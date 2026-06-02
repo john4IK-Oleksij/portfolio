@@ -7,8 +7,8 @@
 // Підключаємо слайдер Swiper з node_modules
 // При необхідності підключаємо додаткові модулі слайдера, вказуючи їх у {} через кому
 // Приклад: { Navigation, Autoplay }
-import Swiper from 'swiper';
-import { Navigation } from 'swiper/modules';
+import Swiper from "swiper";
+import { Navigation, EffectFade, Autoplay } from "swiper/modules";
 /*
 Основні модулі слайдера:
 Navigation, Pagination, Autoplay, 
@@ -24,58 +24,72 @@ import "./slider.scss";
 
 // Ініціалізація слайдерів
 function initSliders() {
-	// Список слайдерів
-	// Перевіряємо, чи є слайдер на сторінці
-	if (document.querySelector('[data-fls-slider]')) { // <- Вказуємо склас потрібного слайдера
-		// Створюємо слайдер
-		new Swiper('[data-fls-slider]', { // <- Вказуємо склас потрібного слайдера
-			// Підключаємо модулі слайдера
-			// для конкретного випадку
-			modules: [Navigation],
-			observer: true,
-			observeParents: true,
-			slidesPerView: 1,
-			spaceBetween: 0,
-			//autoHeight: true,
-			speed: 800,
-
-			//touchRatio: 0,
-			//simulateTouch: false,
-			//loop: true,
-			//preloadImages: false,
-			//lazy: true,
-
-			/*
+  // Список слайдерів
+  // Перевіряємо, чи є слайдер на сторінці
+  if (document.querySelector(".hero__slider")) {
+    const counter = document.querySelector(".hero__counter");
+    const dots = document.querySelectorAll(".hero__dot");
+   //  function updateUI(swiper) {
+   //    const current = swiper.realIndex + 1;
+   //    const total = swiper.slides.length - swiper.loopedSlides * 2;
+   //    counter.textContent = `${String(current).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
+   //    dots.forEach((dot, index) => {
+   //      dot.classList.toggle("hero__dot--active", index === swiper.realIndex);
+   //    });
+   //  }
+    // Створюємо слайдер
+    const heroSlider = new Swiper(".hero__slider", {
+      // <- Вказуємо склас потрібного слайдера
+      // Підключаємо модулі слайдера
+      // для конкретного випадку
+      modules: [Navigation, EffectFade, Autoplay],
+      observer: true,
+      observeParents: true,
+      slidesPerView: 1,
+      spaceBetween: 0,
+      //autoHeight: true,
+      speed: 1000,
+      allowTouchMove: false,
+      //touchRatio: 0,
+      //simulateTouch: false,
+      loop: true,
+      //preloadImages: false,
+      //lazy: true,
+      effect: "fade",
+      fadeEffect: {
+        crossFade: true,
+      },
+    
 			// Ефекти
 			effect: 'fade',
 			autoplay: {
 				delay: 3000,
 				disableOnInteraction: false,
 			},
-			*/
+		
 
-			// Пагінація
-			/*
+      // Пагінація
+      /*
 			pagination: {
 				el: '.swiper-pagination',
 				clickable: true,
 			},
 			*/
 
-			// Скроллбар
-			/*
+      // Скроллбар
+      /*
 			scrollbar: {
 				el: '.swiper-scrollbar',
 				draggable: true,
 			},
 			*/
 
-			// Кнопки "вліво/вправо"
-			navigation: {
-				prevEl: '.swiper-button-prev',
-				nextEl: '.swiper-button-next',
-			},
-			/*
+      // Кнопки "вліво/вправо"
+      navigation: {
+        prevEl: ".swiper-button-prev",
+        nextEl: ".swiper-button-next",
+      },
+      /*
 			// Брейкпоінти
 			breakpoints: {
 				640: {
@@ -97,12 +111,18 @@ function initSliders() {
 				},
 			},
 			*/
-			// Події
-			on: {
-
-			}
-		});
-	}
+      // Події
+      on: {
+      //   init(swiper) {
+      //     updateUI(swiper);
+      //   },
+      //   slideChange(swiper) {
+      //     updateUI(swiper);
+      //   },
+      },
+    });
+  }
 }
-document.querySelector('[data-fls-slider]') ?
-	window.addEventListener("load", initSliders) : null
+document.querySelector(".hero__slider")
+  ? window.addEventListener("load", initSliders)
+  : null;

@@ -10,11 +10,70 @@
         "date": "31.05.2026",
         "start": 1780213378601,
         "end": 1780214565340
+      },
+      {
+        "date": "31.05.2026",
+        "start": 1780215575206,
+        "end": 1780215971752
+      },
+      {
+        "date": "31.05.2026",
+        "start": 1780216159372,
+        "end": 1780216525438
+      },
+      {
+        "date": "31.05.2026",
+        "start": 1780216537100,
+        "end": 1780222325173
+      },
+      {
+        "date": "31.05.2026",
+        "start": 1780222444150,
+        "end": 1780223007985
+      },
+      {
+        "date": "31.05.2026",
+        "start": 1780224159419,
+        "end": 1780229475859
+      },
+      {
+        "date": "31.05.2026",
+        "start": 1780229606307,
+        "end": 1780242078008
+      },
+      {
+        "date": "02.06.2026",
+        "start": 1780410307576,
+        "end": 1780419908464
       }
     ],
     "files": [
       "index.html",
-      "head.html"
+      "head.html",
+      "intent.html",
+      "settings.scss",
+      "variables.css",
+      "style.scss",
+      "header.scss",
+      "header.html",
+      "menu.scss",
+      "ChatGPT Image 31 maj 2026, 13_42_37.png",
+      "remowe-bg_logo.png",
+      "logo-icon.png",
+      "delete_text_logo.png",
+      "intent.scss",
+      "vision.jpg",
+      "vision-01.jpg",
+      "comfort.jpg",
+      "comfort-01.jpg",
+      "details.jpg",
+      "Не подтвержден 959140.crdownload",
+      "details-01.jpg",
+      "detail.jpg",
+      "detail-01.jpg",
+      "experience.jpg",
+      "scroll.scss",
+      "slider.js"
     ]
   }
 }

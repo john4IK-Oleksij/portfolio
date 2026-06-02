@@ -1,5 +1,53 @@
 .header {
-	// .header__container
-	&__container {
-	}
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 100;
+  padding-block: 16px;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.45) 0%,
+    rgba(0, 0, 0, 0.15) 60%,
+    transparent 100%
+  );
+  /* .heiner */
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* .header__logo */
+
+  &__logo {
+  }
+
+  /* .header__logo-link */
+
+  &__logo-link {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+  }
+  /* .header__logo-image */
+
+  &__logo-image {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+  }
+
+  /* .header__logo-text */
+
+  &__logo-text {
+    // text-transform: uppercase;
+    font-family: "GeneralSans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #8bb8ff;
+  }
 }
