@@ -45,6 +45,11 @@
         "date": "02.06.2026",
         "start": 1780410307576,
         "end": 1780419908464
+      },
+      {
+        "date": "03.06.2026",
+        "start": 1780494216690,
+        "end": 1780509223328
       }
     ],
     "files": [
@@ -73,7 +78,8 @@
       "detail-01.jpg",
       "experience.jpg",
       "scroll.scss",
-      "slider.js"
+      "slider.js",
+      "intent.js"
     ]
   }
 }

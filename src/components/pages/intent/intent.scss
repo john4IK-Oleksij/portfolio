@@ -61,6 +61,7 @@
     flex-direction: column;
     min-height: 100svh;
     @include adaptiveValue("padding-top", 170, 15);
+    @include adaptiveValue("padding-bottom", 40, 15);
     @include adaptiveValue("gap", 50, 20);
   }
   &__head {
@@ -70,7 +71,7 @@
   &__title {
     line-height: 1.05;
     font-weight: 600;
-    @include adaptiveValue("font-size", 48, 28);
+    @include adaptiveValue("font-size", 40, 28);
     &:not(:last-child) {
       margin-bottom: 24px;
     }
@@ -80,10 +81,10 @@
     }
   }
   &__search {
+    max-width: 50%;
   }
   &__answer-text {
-    max-width: 50%;
-    font-size: 20px;
+    max-width: 40%;
     line-height: 1.4;
     color: rgba(255, 255, 255, 0.75);
     opacity: 1;
@@ -155,18 +156,21 @@
   }
 }
 .search-box {
-  display: flex;
+  display: inline-flex;
+  width: max-content;
   align-items: center;
-  min-height: 130px;
-  padding-inline: 40px;
+  min-height: 80px;
+  min-width: 500px;
+  max-width: 1200px;
+  padding-inline: 30px;
   border-radius: 999px;
   background-color: #fff;
   &__icon {
     flex-shrink: 0;
     svg {
       color: var(--bg-color);
-      width: 60px;
-      height: 60px;
+      width: 40px;
+      height: 40px;
     }
   }
   &__content {
@@ -177,9 +181,9 @@
   }
   &__word {
     color: #111827;
-    font-size: clamp(36px, 5vw, 72px);
     font-weight: 500;
     line-height: 1;
+    @include adaptiveValue("font-size", 56, 32);
   }
   &__cursor {
     width: 3px;
@@ -188,14 +192,19 @@
     background-color: #111827;
     animation: blink 1s infinite;
   }
-
+  &__measure {
+    position: absolute;
+    visibility: hidden;
+    pointer-events: none;
+    white-space: nowrap;
+    font: inherit;
+    letter-spacing: inherit;
+  }
   &__arrow {
     display: flex;
     align-items: center;
     justify-content: center;
-
     flex-shrink: 0;
-
     svg {
       color: var(--bg-color);
       width: 60px;
@@ -203,7 +212,6 @@
     }
   }
 }
-
 @keyframes blink {
   50% {
     opacity: 0;

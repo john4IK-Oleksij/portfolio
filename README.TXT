@@ -22,6 +22,6 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "Create hero concept and layout"
+git commit -m "scenariusz druku bez image"
 git push
 

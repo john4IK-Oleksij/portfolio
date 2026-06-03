@@ -112,7 +112,7 @@ Search 05
 What will users remember?
 ===================================
 01
-I need a website.
+I need a website.(Where should I start?)
 Every project starts with understanding the objective behind it. The right solution depends on goals, users and requirements. A clear direction leads to better decisions throughout development.
 
 02
@@ -130,3 +130,6 @@ Details shape how quality is perceived. Spacing, animations, states and micro-in
 05
 Will it be easy to use?
 People remember how a product feels more than how it looks. A successful website should feel natural, predictable and comfortable to navigate. Good usability turns visitors into returning users.
+
+===============
+"Роби зараз!  Не чекай ідеального моменту, роби, як зможеш, як вийде, але роби зараз. Не міняй намір і не відкладай, попри невдоволення та сумніви - роби і йди вперед"
