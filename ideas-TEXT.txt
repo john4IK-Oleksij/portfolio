@@ -133,3 +133,39 @@ People remember how a product feels more than how it looks. A successful website
 
 ===============
 "Роби зараз!  Не чекай ідеального моменту, роби, як зможеш, як вийде, але роби зараз. Не міняй намір і не відкладай, попри невдоволення та сумніви - роби і йди вперед"
+=====================
+01
+Understand
+Every project starts with understanding goals,
+requirements and user expectations.
+02
+Plan
+Clear structure and content hierarchy
+help avoid problems later.
+03
+Build
+Clean code, responsive layouts
+and attention to detail.
+04
+Refine
+Small improvements often have the biggest impact
+on the overall experience.////
++++++++++++++++++
+01
+Розуміти
+Кожен проект починається з розуміння цілей,
+вимог та очікувань користувачів.
+02
+Планувати
+Чітка структура та ієрархія контенту
+допомагають уникнути проблем пізніше.
+03
+Створювати
+Чистий код, адаптивні макети
+та увага до деталей.
+04
+Удосконалювати
+Невеликі покращення часто мають найбільший вплив
+на загальний досвід.
+=====================
+Interaction as intended.

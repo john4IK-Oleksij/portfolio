@@ -1,35 +1,67 @@
 import "./intent.scss";
 // >===================
+import vision from "@img/vision.jpg";
+import experience from "@img/experience.jpg";
+import precision from "@img/precision.jpg";
+import detail from "@img/detail.jpg";
+import comfort from "@img/comfort.jpg";
 const heroData = [
   {
     query: "I need a website.",
-    image: "vision.jpg",
-    answer:
-      "Every project starts with understanding the objective behind it. The right solution depends on goals, users and requirements. A clear direction leads to better decisions throughout development.",
+    image: vision,
+    answer: `
+    Every project starts with
+    <span class="hero__accent">understanding the objective</span>.
+    The right solution depends on
+    <span class="hero__accent">goals, users and requirements</span>.
+    A clear direction leads to better decisions throughout development.
+  `,
   },
   {
     query: "Will users find what they need?",
-    image: "experience.jpg",
-    answer:
-      "A good interface should guide users without requiring extra effort. Clear structure and intuitive navigation help people reach their goals faster. Simplicity often creates the best experience.",
-  },
-  {
-    query: "Will it work on every device?",
-    image: "precision.jpg",
-    answer:
-      "Users expect the same quality whether they visit from a phone, tablet or desktop. Responsive layouts and consistent behavior are essential parts of development. Reliability builds trust from the very first interaction.",
-  },
-  {
-    query: "What about the small details?",
-    image: "detail.jpg",
-    answer:
-      "Details shape how quality is perceived. Spacing, animations, states and micro-interactions influence the experience more than most people realize. Thoughtful refinement makes an interface feel complete.",
+    image: experience,
+    answer: `
+    A good interface should guide users without requiring extra effort.
+    <span class="hero__accent">Clear structure</span> and
+    <span class="hero__accent">intuitive navigation</span>
+    help people reach their goals faster.
+    <span class="hero__accent">Simplicity</span> often creates the best experience.
+  `,
   },
   {
     query: "Will it be easy to use?",
-    image: "comfort.jpg",
-    answer:
-      "People remember how a product feels more than how it looks. A successful website should feel natural, predictable and comfortable to navigate. Good usability turns visitors into returning users.",
+    image: comfort,
+    answer: `
+    People remember
+    <span class="hero__accent">the feeling of a product</span>
+    more than how it looks.
+    A successful website should feel natural, predictable and comfortable to navigate.
+    <span class="hero__accent">Good usability</span>
+    turns visitors into returning users.
+  `,
+  },
+  {
+    query: "What about the small details?",
+    image: precision,
+    answer: `
+    <span class="hero__accent">Details</span>
+    shape how quality is perceived.
+    Spacing, animations, states and micro-interactions
+    <span class="hero__accent">have a greater impact on the experience</span>
+    than most people realize.
+    Thoughtful refinement makes an interface feel complete.
+  `,
+  },
+  {
+    query: "Will this work on every device?",
+    image: detail,
+    answer: `
+    Users expect the same experience whether they're visiting your site on a phone, tablet, or computer.
+    <span class="hero__accent">Ease of use</span>
+    and <span class="hero__accent">Navigation</span>
+    should remain consistent across all devices.
+    Every screen deserves the same level of attention.
+`,
   },
 ];
 const searchWord = document.querySelector(".search-box__word");
@@ -71,7 +103,8 @@ function eraseText(element, speed = 60) {
 // ?-------------------
 function renderSlide(index) {
   const slide = heroData[index];
-  answerText.textContent = slide.answer;
+  heroImage.src = slide.image;
+  answerText.innerHTML = slide.answer;
   counter.textContent = `${String(index + 1).padStart(2, "0")} / ${String(heroData.length).padStart(2, "0")}`;
   dots.forEach((dot, dotIndex) => {
     dot.classList.toggle("hero__dot--active", dotIndex === index);
@@ -94,11 +127,18 @@ async function runHero() {
     await wait(1000);
     currentSlide++;
   }
-  await typeText("Show me your work.", searchWord);
+  await typeText("Show me the details.", searchWord);
   await wait(1500);
-  const workSection = document.querySelector(".work");
+  const workSection = document.querySelector(".details");
   const header = document.querySelector(".header");
-  smoothScrollTo(workSection.offsetTop - header.offsetHeight - 40, 3000);
+  smoothScrollTo(workSection.offsetTop - header.offsetHeight - 20, 3000);
+}
+async function changeSlide(index) {
+  heroImage.classList.add("hero__image--hidden");
+  await wait(800);
+  heroImage.src = heroData[index].image;
+  renderSlide(index);
+  heroImage.classList.remove("hero__image--hidden");
 }
 function smoothScrollTo(targetY, duration = 2500) {
   const startY = window.scrollY;

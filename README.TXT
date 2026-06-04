@@ -22,6 +22,6 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "scenariusz druku bez image"
+git commit -m "scenariusz z image/ final version"
 git push
 
