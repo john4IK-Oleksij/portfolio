@@ -5,12 +5,15 @@
 	width: 100%;
 	z-index: 100;
   padding-block: 16px;
-  background: linear-gradient(
-    180deg,
-    rgba(0, 0, 0, 0.45) 0%,
-    rgba(0, 0, 0, 0.15) 60%,
-    transparent 100%
-  );
+background: linear-gradient(
+  135deg,
+  rgba(255, 255, 255, 0.12) 0%,
+  rgba(255, 255, 255, 0.04) 100%
+);
+backdrop-filter: blur(24px);
+-webkit-backdrop-filter: blur(24px);
+border: 1px solid rgba(255, 255, 255, 0.1);
+  
   /* .heiner */
 
   &__container {
@@ -30,7 +33,7 @@
     z-index: 5;
     display: flex;
     align-items: flex-end;
-    gap: 12px;
+  @include adaptiveValue("gap", 20, 12);
   }
   /* .header__logo-image */
 
@@ -38,6 +41,8 @@
     width: 64px;
     height: 64px;
     object-fit: cover;
+      @include adaptiveValue("width", 64, 40, 0, $containerWidth, 767);
+      @include adaptiveValue("height", 64, 40, 0, $containerWidth, 767);
   }
 
   /* .header__logo-text */
@@ -48,6 +53,6 @@
     font-size: 18px;
     font-weight: 600;
     line-height: 1.2;
-    color: #8bb8ff;
+    color: var(--secondary-Text-color);
   }
 }

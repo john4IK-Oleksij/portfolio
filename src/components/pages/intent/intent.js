@@ -4,6 +4,7 @@ import vision from "@img/vision.jpg";
 import experience from "@img/experience.jpg";
 import precision from "@img/precision.jpg";
 import detail from "@img/detail.jpg";
+import detaill from "@img/detaill.jpg";
 import comfort from "@img/comfort.jpg";
 const heroData = [
   {
@@ -54,7 +55,7 @@ const heroData = [
   },
   {
     query: "Will this work on every device?",
-    image: detail,
+    image: detaill,
     answer: `
     Users expect the same experience whether they're visiting your site on a phone, tablet, or computer.
     <span class="hero__accent">Ease of use</span>

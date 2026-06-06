@@ -12,9 +12,11 @@ import lightGallery from 'lightgallery';
 const KEY = '7EC452A9-0CFD441C-BD984C7C-17C8456E';
 
 // Плагіни
-// lgZoom, lgAutoplay, lgComment, lgFullscreen, lgHash, lgPager, lgRotate, lgShare, lgThumbnail, lgVideo, lgMediumZoom
+// lgZoom, lgAutoplay, lgComment, lgFullscreen, lgHash, lgPager, lgRotate, lgShare, lgThumbnail, lgVideo,
+	// lgMediumZoom
 // import lgThumbnail from 'lightgallery/plugins/thumbnail/lg-thumbnail.min.js'
-//import lgZoom from 'lightgallery/plugins/zoom/lg-zoom.min.js'
+import lgZoom from 'lightgallery/plugins/zoom/lg-zoom.min.js'
+import lgVideo from 'lightgallery/plugins/video/lg-video.min.js'
 
 // Базові стилі
 import './assets/lightgallery.css';
@@ -22,9 +24,9 @@ import './assets/lightgallery.css';
 // Стилі доповнень
 // import './assets/lg-transitions.css';
 // import './assets/lg-thumbnail.css';
-// import './assets/lg-video.css';
+import './assets/lg-video.css';
 // import './assets/lg-autoplay.css';
-// import './assets/lg-zoom.css';
+import './assets/lg-zoom.css';
 // import './assets/lg-pager.css';
 // import './assets/lg-fullscreen.css';
 // import './assets/lg-share.css';
@@ -35,7 +37,7 @@ import './assets/lightgallery.css';
 // import './assets/lg-relative-caption.css';
 
 // Усі стилі
-// import './assets/lightgallery-bundle.css';
+import './assets/lightgallery-bundle.css';
 
 /*
 const galleries = document.querySelectorAll('[data-fls-gallery]');
@@ -51,14 +53,34 @@ if (galleries.length) {
 */
 // Запуск
 function initGallery() {
-	if (document.querySelector('[data-fls-gallery]')) {
-		const gallery = new lightGallery(document.querySelector('[data-fls-gallery]'), {
-			//plugins: [lgZoom, lgThumbnail],
-			licenseKey: KEY,
-			selector: 'a',
-			speed: 500,
-		})
+	const galleries = document.querySelectorAll('[data-fls-gallery]');
+	if (galleries.length) {
+		galleries.forEach(gallery => {
+			lightGallery(gallery, {
+				plugins: [lgZoom, lgVideo],
+				zoom: true,
+				actualSize: true,
+				licenseKey: KEY,
+				selector: "a",
+				speed: 500,
+				controls: true,
+				showCloseIcon: true,
+				hideBarsDelay: 0,
+				showBarsAfter: 0,
+				closable: true,
+				closeOnTap: true,
+				escKey: true,
+				download: false,
+				mobileSettings: {
+					controls: true,
+					showCloseIcon: true,
+					download: false,
+				},
+			});
+		});
 	}
 }
-window.addEventListener('load', initGallery())
+window.addEventListener("load", () => {
+  initGallery();
+});
 

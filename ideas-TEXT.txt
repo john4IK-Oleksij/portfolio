@@ -169,3 +169,65 @@ on the overall experience.////
 на загальний досвід.
 =====================
 Interaction as intended.
+==============
+----------Forms
+Поле з помилкою валідації.
+Форма після успішного заповнення.
+Багатокрокова форма (stepper).
+Floating labels або focus-стани.
+Контактна форма на мобільному.
+-----------Navigation
+Desktop navigation.
+Mobile hamburger menu.
+Sticky navigation при скролі.
+Mega menu або dropdown.
+Breadcrumbs.
+-----------Cards
+Product card.
+Article/blog card.
+Team member card.
+Pricing card.
+Dashboard/statistics card.
+-----------Filters
+Sidebar filters.
+Active filter tags.
+Search + autocomplete.
+Sorting dropdown.
+Empty results після фільтрації.
+----------Modals
+Confirmation dialog.
+Login/Register modal.
+Image lightbox.
+Success popup.
+Cookie/settings modal.
+-----------Responsive
+Той самий екран на Desktop.
+Tablet версія.
+Mobile версія.
+Responsive navigation.
+Responsive grid transformation.
+---------States
+1. Loading Skeleton
+Сірі заглушки карток до завантаження контенту.
+Якщо немає власного прикладу — можна пропустити.
+2. Loading Spinner
+Крутилка завантаження.
+Якщо не маєш такого екрану — краще не вигадувати.
+3. Порожній стан
+Порожній кошик.
+Порожній список порівняння.
+Немає результатів пошуку.
+4. Успішний стан
+Success Modal у Savoure.
+Успішне оформлення замовлення.
+Успішне надсилання форми.
+5. Помилка
+Невалідний email.
+Помилка валідації форми.
+Поле з червоною рамкою та повідомленням.
+---------Micro Interactions
+Hover на кнопці.
+Hover на картці.
+Focus на input.
+Tooltip.
+Accordion opening.

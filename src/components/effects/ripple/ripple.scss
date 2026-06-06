@@ -3,6 +3,9 @@
 	overflow: hidden;
 	background-color: #333;
 	padding: 15px;
+	&.tabs-details__btn{
+		  @include adaptiveValue("padding", 15, 5, 0, $containerWidth, 767);
+	}
 }
 .--ripple {
 	position: absolute;

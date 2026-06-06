@@ -5,8 +5,10 @@
   width: 100%;
   z-index: 100;
   padding-block: 16px;
-  background: -webkit-gradient(linear, left top, left bottom, from(rgba(0, 0, 0, 0.45)), color-stop(60%, rgba(0, 0, 0, 0.15)), to(transparent));
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.15) 60%, transparent 100%);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   /* .heiner */
 }
 .header__container {
@@ -32,7 +34,7 @@
   -webkit-box-align: end;
       -ms-flex-align: end;
           align-items: flex-end;
-  gap: 12px;
+  gap: 20px;
 }
 .header {
   /* .header__logo-image */
@@ -51,5 +53,5 @@
   font-size: 18px;
   font-weight: 600;
   line-height: 1.2;
-  color: #8bb8ff;
+  color: var(--secondary-Text-color);
 }
