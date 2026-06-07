@@ -22,6 +22,6 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "tabs-hero-adaptive final version"
+git commit -m "version- work card"
 git push
 

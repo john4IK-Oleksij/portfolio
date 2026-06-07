@@ -85,6 +85,11 @@
         "date": "06.06.2026",
         "start": 1780750186320,
         "end": 1780763701057
+      },
+      {
+        "date": "07.06.2026",
+        "start": 1780853238251,
+        "end": 1780858527934
       }
     ],
     "files": [
@@ -154,7 +159,8 @@
       "interaction-05-preview.jpg",
       "lg-custom.css",
       "ripple.scss",
-      "detaill.jpg"
+      "detaill.jpg",
+      "slide-02.jpg"
     ]
   }
 }
