@@ -90,6 +90,11 @@
         "date": "07.06.2026",
         "start": 1780853238251,
         "end": 1780858527934
+      },
+      {
+        "date": "08.06.2026",
+        "start": 1780915107782,
+        "end": 1780926327236
       }
     ],
     "files": [
@@ -160,7 +165,27 @@
       "lg-custom.css",
       "ripple.scss",
       "detaill.jpg",
-      "slide-02.jpg"
+      "slide-02.jpg",
+      "chrome_qJXC1h1QaA.png",
+      "furniture-03.jpg",
+      "furniture-04.jpg",
+      "furniture-05.jpg",
+      "furniture-02.jpg",
+      "furniture-01.jpg",
+      "furniture-07.jpg",
+      "furniture-06.jpg",
+      "furniture-05 (1).jpg",
+      "furniture-04 (1).jpg",
+      "furniture-03 (1).jpg",
+      "slide-03.jpg",
+      "svoi-07.jpg",
+      "svoi-06.jpg",
+      "svoi-03.jpg",
+      "svoi-02.jpg",
+      "svoi-01.jpg",
+      "svoi-08.jpg",
+      "svoi-05.jpg",
+      "slide-04.jpg"
     ]
   }
 }

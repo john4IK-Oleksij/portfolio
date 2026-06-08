@@ -22,6 +22,6 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version- work card"
+git commit -m "version- work card - final"
 git push
 
