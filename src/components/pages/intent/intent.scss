@@ -55,11 +55,9 @@
     }
   }
   &__image {
-    // object-fit: 4 / 3;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    // object-position:right ;
     opacity: 1;
     transition:
       opacity 0.8s ease,
@@ -76,7 +74,7 @@
     min-height: 100svh;
     @include adaptiveValue("padding-top", 170, 100);
     @include adaptiveValue("padding-bottom", 40, 0);
-    @include adaptiveValue("gap", 50, 20);
+    @include adaptiveValue("gap", 40, 20);
   }
   &__head {
     max-width: 50%;
@@ -134,7 +132,7 @@
   }
   &__answer-text {
     max-width: 40%;
-    line-height: 1.4;
+    line-height: 1.2;
     color: rgba(255, 255, 255, 0.75);
     filter: drop-shadow(0 0 12px rgba(0, 0, 0, 0.6));
     opacity: 1;
@@ -142,7 +140,7 @@
     transition:
       opacity 0.6s ease,
       transform 0.6s ease;
-    @include adaptiveValue("font-size", 28, 18);
+    @include adaptiveValue("font-size", 24, 18);
     @media (max-width: 767.98px) {
       max-width: 80%;
       line-height: 1.1;
@@ -150,11 +148,6 @@
     }
     @media (max-width: 491.98px) {
       max-width: 100%;
-      // background: linear-gradient(
-      //   135deg,
-      //   rgba(255, 255, 255, 0.12) 0%,
-      //   rgba(255, 255, 255, 0.04) 100%
-      // );
       background: linear-gradient(
         180deg,
         rgba(0, 0, 0, 0) 0%,
@@ -236,9 +229,11 @@
   min-width: 500px;
   max-width: 1200px;
   border-radius: 999px;
-  background-color: #fff;
-  @include adaptiveValue("padding", 30, 10);
-  @include adaptiveValue("height", 80, 50);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255);
+  @include adaptiveValue("padding", 12, 8);
   @media (max-width: 767.98px) {
     border-radius: 160px;
     min-width: 200px;
@@ -250,33 +245,30 @@
     justify-content: center;
     align-items: center;
     svg {
-      color: var(--bg-color);
+      color: #fff;
       @include adaptiveValue("width", 40, 20);
       @include adaptiveValue("height", 40, 20);
     }
   }
   &__content {
     display: inline;
-    // display: flex;
-    //   justify-content: center;
-    //   align-items: center;
+    align-items: baseline;
     @include adaptiveValue("margin-inline", 28, 10);
-    // @include adaptiveValue("margin-block", 28, 4);
   }
   &__word {
-    // display: inline;
-    color: #1a1f29;
-    font-weight: 500;
-    @include adaptiveValue("font-size", 56, 22);
+    color: #fff;
+    line-height: normal;
+    letter-spacing: 2px;
+    @include adaptiveValue("font-size", 32, 22);
   }
   &__cursor {
     display: inline-block;
-    // vertical-align: middle;
-    width: 3px;
+    height: 16px;
     margin-left: 10px;
-    background-color: #111827;
+    background-color: #fff;
+
     animation: blink 1s infinite;
-    @include adaptiveValue("height", 60, 20);
+    @include adaptiveValue("height", 24, 18);
     @include adaptiveValue("width", 3, 2);
   }
   &__measure {
@@ -292,7 +284,9 @@
     flex-shrink: 0;
     margin-left: auto;
     svg {
-      color: var(--bg-color);
+      // color: var(--bg-color);
+      color: #fff;
+
       @include adaptiveValue("width", 40, 20);
       @include adaptiveValue("height", 40, 20);
     }
@@ -305,11 +299,8 @@
 }
 //> ========================
 .details {
-  // min-height: 100svh;
-  // margin-top: 100px;
   position: relative;
   z-index: 1;
-  // background-color: $bgColor;
   /* .details__container */
 
   &__container {
@@ -500,7 +491,7 @@
   &__container {
     display: flex;
     flex-direction: column;
-    @include adaptiveValue("gap", 40, 15);
+    @include adaptiveValue("gap", 40, 20);
   }
   /* .work__title */
   &__title {
@@ -524,13 +515,42 @@
   &__body {
     display: flex;
     flex-direction: column;
-    @include adaptiveValue("gap", 40, 15);
+    @include adaptiveValue("gap", 40, 30);
   }
   /* .work__couple */
   &__couple {
   }
-  /* .work__box */
-  &__box {
+  /* .work__subtitle */
+  &__subtitle {
+    padding-left: 30px;
+    @include adaptiveValue("font-size", 32, 22);
+  }
+  /* .work__other-item */
+  &__other-item {
+    position: relative;
+    padding-left: 30px;
+      @media (max-width: 491px) {
+    padding-left: 0;
+      }
+    &:before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+      width: 15px;
+      height: 8px;
+      background-color: rgb(45, 132, 253);
+        @media (max-width: 491px) {
+      display: none;
+      }
+    }
+  }
+  /* .work__other */
+  &__other {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
   }
 }
 .work-item {
@@ -539,19 +559,26 @@
   align-items: center;
   &:nth-child(even) {
     flex-direction: row-reverse;
-  }
-  @include adaptiveValue("gap", 40, 15);
-  @media (max-width: 767.98px) {
-    .work-item,
-    .work-item:nth-child(even) {
+    @media (max-width: 600.98px) {
       flex-direction: column;
+      align-items: stretch;
     }
+  }
+  @include adaptiveValue("gap", 40, 12, 0, $containerWidth, 767.98);
+  @media (max-width: 600.98px) {
+    flex-direction: column;
   }
   /* .work-item__gallery */
   &__gallery {
     flex: 0 0 44%;
     max-width: 44%;
     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @media (max-width: 600.98px) {
+      max-width: 100%;
+    }
   }
   /* .work-item__image */
   &__image {
@@ -559,6 +586,9 @@
     height: 100%;
     overflow: hidden;
     img {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
       transition: transform 0.3s ease;
     }
     @media (any-hover: hover) {
@@ -574,9 +604,15 @@
     width: 100%;
     display: flex;
     flex-direction: column;
-    @include adaptiveValue("gap", 20, 15);
+    @include adaptiveValue("gap", 40, 12, 0, $containerWidth, 767.98);
+    @media (max-width: 600.98px) {
+      max-width: 100%;
+    }
     .work-item:nth-child(even) & {
       align-items: flex-end;
+      @media (max-width: 600.98px) {
+        max-width: 100%;
+      }
     }
   }
   /* .work-item__title */
@@ -587,6 +623,9 @@
     position: relative;
     width: fit-content;
     @include adaptiveValue("font-size", 32, 22);
+    .work-item:nth-child(even) & {
+      text-align: end;
+    }
     &::after {
       content: "";
       position: absolute;
@@ -628,8 +667,9 @@
     font-weight: 500;
     color: var(--secondary-Text-color);
     transition: color 0.3s ease;
-     position: relative;
+    position: relative;
     width: fit-content;
+    @include adaptiveValue("font-size", 20, 18);
     &::after {
       content: "";
       position: absolute;
@@ -648,6 +688,78 @@
         &::after {
           transform: scaleX(1);
         }
+      }
+    }
+  }
+}
+.other-card {
+  display: flex;
+  align-items: center;
+     @include adaptiveValue("gap", 15, 8);
+      @media (max-width: 491px) {
+       flex-direction: column;
+      }
+  /* .other-card__image */
+  &__image {
+    max-width: 150px;
+    width: 100%;
+    height: 100%;
+      @media (max-width: 491px) {
+     max-width: 100%;
+      }
+    //  aspect-ratio: 9 / 6 ;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top left;
+    }
+  }
+  /* .other-card__body */
+  &__body {
+    display: flex;
+    @include adaptiveValue("gap", 12, 8);
+    @media (max-width: 767px) {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+  /* .other-card__decsription */
+  &__description {
+    line-height: 1.2;
+    color: #fff;
+    display: -webkit-box;
+    // число ліній (line-clamp)
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    @include adaptiveValue("font-size", 18, 16);
+  }
+  /* .other-card__title */
+  &__title {
+    line-height: 1.05;
+    font-weight: 600;
+    color: #fff;
+    transition: color 0.3s ease;
+    position: relative;
+    width: fit-content;
+    @include adaptiveValue("font-size", 22, 20);
+    @media (any-hover: hover) {
+      &:hover {
+        color: var(--secondary-Text-color);
+      }
+    }
+  }
+  /* .other-card__link */
+  &__link {
+    max-width: 150px;
+    width: 100%;
+    font-weight: 500;
+    color: var(--secondary-Text-color);
+    @include adaptiveValue("font-size", 20, 18);
+    @media (any-hover: hover) {
+      &:hover {
+        text-decoration: underline;
       }
     }
   }

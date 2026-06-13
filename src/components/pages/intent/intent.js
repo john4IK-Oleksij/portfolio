@@ -8,14 +8,13 @@ import detaill from "@img/detaill.jpg";
 import comfort from "@img/comfort.jpg";
 const heroData = [
   {
-    query: "I need a website.",
+    query: "Where does a project begin?",
     image: vision,
     answer: `
-    Every project starts with
-    <span class="hero__accent">understanding the objective</span>.
-    The right solution depends on
-    <span class="hero__accent">goals, users and requirements</span>.
-    A clear direction leads to better decisions throughout development.
+ <span class="hero__accent">Understanding the objective</span> comes first.
+The right approach depends on
+<span class="hero__accent">goals, users, and requirements</span>.
+A clear direction leads to better decisions throughout the project.
   `,
   },
   {
@@ -45,12 +44,14 @@ const heroData = [
     query: "What about the small details?",
     image: precision,
     answer: `
-    <span class="hero__accent">Details</span>
-    shape how quality is perceived.
-    Spacing, animations, states and micro-interactions
-    <span class="hero__accent">have a greater impact on the experience</span>
-    than most people realize.
-    Thoughtful refinement makes an interface feel complete.
+   <span class="hero__accent">Details</span>
+shape the perception of quality.
+Intervals, animations, states, and microinteractions
+have a greater impact on the experience</span>
+than most people realize.
+Thoughtful refinement creates the impression of a complete interface.
+Even the most complex product should be
+<span class="hero__accent">understandable and intuitive</span>.
   `,
   },
   {
@@ -128,11 +129,15 @@ async function runHero() {
     await wait(1000);
     currentSlide++;
   }
-  await typeText("Show me the details.", searchWord);
-  await wait(1500);
-  const workSection = document.querySelector(".details");
-  const header = document.querySelector(".header");
-  smoothScrollTo(workSection.offsetTop - header.offsetHeight - 20, 3000);
+await typeText("Show me the details.", searchWord);
+await wait(1500);
+const heroSection = document.querySelector(".hero");
+if (window.scrollY > heroSection.offsetHeight) {
+  return;
+}
+const workSection = document.querySelector(".details");
+const header = document.querySelector(".header");
+smoothScrollTo(workSection.offsetTop - header.offsetHeight - 20, 3000);
 }
 async function changeSlide(index) {
   heroImage.classList.add("hero__image--hidden");
@@ -162,7 +167,3 @@ runHero();
 function wait(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
-// test();
-// typeText();
-// renderSlide();
-// runHeroSequence();
