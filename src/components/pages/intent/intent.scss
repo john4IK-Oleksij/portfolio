@@ -11,6 +11,10 @@
   &__work {
     @include adaptiveValue("margin-bottom", 60, 20);
   }
+  /* .page__about */
+  &__about {
+    @include adaptiveValue("margin-bottom", 60, 20);
+  }
 }
 .hero {
   position: relative;
@@ -768,3 +772,220 @@
     }
   }
 }
+// >=========== about ============
+.about {
+  /* .about__container */
+  &__container {
+  }
+  /* .about__top */
+  &__top {
+  }
+  /* .about__bottom */
+  &__bottom {
+  }
+}
+.head-about {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  @include adaptiveValue("gap", 80, 15, 0, $containerWidth, 767.98);
+  @media (max-width: 991.98px) {
+    grid-template-columns: 1fr;
+  }
+
+  /* .head-about__main */
+  &__main {
+    display: flex;
+    flex-direction: column;
+    @include adaptiveValue("gap", 32, 10, 0, $containerWidth, 767.98);
+  }
+  /* .head-about__title */
+  &__title {
+    position: relative;
+    line-height: 1.05;
+    font-weight: 600;
+    padding-left: 40px;
+    @include adaptiveValue("font-size", 42, 32);
+    &:before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+      width: 15px;
+      height: 15px;
+      background-color: #2d84fd;
+    }
+  }
+  /* .head-about__text */
+  &__text {
+    // max-width: 340px;
+    p {
+      font-weight: 300;
+      line-height: 1.65;
+      color: var(--main-color);
+      &:not(:last-child) {
+        @include adaptiveValue(
+          "margin-bottom",
+          24,
+          8,
+          0,
+          $containerWidth,
+          767.98
+        );
+      }
+    }
+    @include adaptiveValue("font-size", 20, 18);
+  }
+  /* .head-about__task */
+  &__task {
+    display: flex;
+    flex-direction: column;
+        @include adaptiveValue("gap", 32, 10);
+
+  }
+  /* .head-about__subtitle */
+  &__subtitle {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--label-color);
+  }
+  /* .head-about__list */
+  &__list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 70px;
+      top: 18px;
+      bottom: 18px;
+      width: 1px;
+      background: var(--label-color);
+      @media (max-width: 767.98px) {
+        display: none;
+      }
+    }
+  }
+  /* .head-about__item */
+  &__item {
+    display: grid;
+    grid-template-columns: 48px 12px 1fr;
+    align-items: center;
+    @include adaptiveValue("padding-top", 18, 4);
+    @include adaptiveValue("padding-bottom", 18, 4);
+    @include adaptiveValue("gap", 16, 10);
+    @media (max-width: 767.98px) {
+      grid-template-columns: 48px 1fr;
+    }
+    span:first-child {
+      font-weight: 500;
+      color: var(--label-color);
+          @include adaptiveValue("font-size", 32, 22);
+
+    }
+    span:nth-child(2) {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--label-color);
+      @media (max-width: 767.98px) {
+        display: none;
+      }
+    }
+    &:first-child {
+      span:nth-child(2) {
+        &::before {
+          top: 50%;
+          height: 32px;
+        }
+      }
+    }
+    &:last-child {
+      span:nth-child(2) {
+        &::before {
+          top: -32px;
+          height: 32px;
+        }
+      }
+    }
+  }
+  /* .head-about__body */
+  &__body {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 200px 1fr;
+    column-gap: 16px;
+    padding-left: 20px;
+    @media (max-width: 767.98px) {
+      padding: 0;
+    }
+    @media (max-width: 600.98px) {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* .head-about__name */
+  &__name {
+    font-size: 22px;
+    line-height: 1.2;
+    color: var(--secondary-Text-color);
+  }
+  /* .head-about__descr */
+  &__descr {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--main-color);
+  }
+}
+.bottom-about {
+		/* .bottom-about__skills */
+		&__skills {
+		}
+		/* .bottom-about__techno */
+		&__techno {
+		}
+		/* .bottom-about__principles */
+		&__principles {
+		}
+}
+.skills {
+		/* .skills__title */
+		&__title {
+		}
+		/* .skills__list */
+		&__list {
+		}
+		/* .skills__item */
+		&__item {
+		}
+		/* .skills__subtitle */
+		&__subtitle {
+		}
+		/* .skills__text */
+		&__text {
+		}
+}
+.techno {
+		/* .techno__title */
+		&__title {
+		}
+		/* .techno__list */
+		&__list {
+		}
+		/* .techno__item */
+		&__item {
+		}
+}
+.principles {
+		/* .principles__title */
+		&__title {
+		}
+		/* .principles__list */
+		&__list {
+		}
+		/* .principles__item */
+		&__item {
+		}
+}
+

@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version- work card-errorwork - final"
+git commit -m "version-about-head"
 git push
 ========================
 What matters to me?
