@@ -3,18 +3,20 @@
 	<nav class="menu__body">
 		<ul class="menu__list">
 			<each loop='item in [
-					{"href": "#","ancor": "work"},
-					{"href": "#","ancor": "about"},
-					{"href": "#","ancor": "contact"}
+				  {"href": "#work","ancor": "work"},
+	           {"href": "#about","ancor": "about"},
+	           {"href": "#contact","ancor": "contact"}
 				]'>
 				<if condition="'[[active]]' === '[[item.ancor]]'">
 					<li class="menu__item">
-						<a href="[[item.href]]" class="menu__link menu__link--active">[[item.ancor]]</a>
+						<a href="#" data-fls-scrollto="[[item.href]]" data-fls-scrollto-header
+							class="menu__link menu__link--active">[[item.ancor]]</a>
 					</li>
 				</if>
 				<else>
 					<li class="menu__item">
-						<a href="[[item.href]]" class="menu__link">[[item.ancor]]</a>
+						<a href="#" data-fls-scrollto="[[item.href]]" data-fls-scrollto-header
+							class="menu__link">[[item.ancor]]</a>
 					</li>
 				</else>
 			</each>

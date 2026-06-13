@@ -125,6 +125,11 @@
         "date": "13.06.2026",
         "start": 1781344668069,
         "end": 1781347522956
+      },
+      {
+        "date": "13.06.2026",
+        "start": 1781357640760,
+        "end": 1781362569697
       }
     ],
     "files": [
@@ -223,7 +228,8 @@
       "savoure-03.jpg",
       "savoure-02.jpg",
       "savoure-07.jpg",
-      "savoure-06.jpg"
+      "savoure-06.jpg",
+      "menu.html"
     ]
   }
 }
