@@ -1,8 +1,8 @@
 [data-fls-ripple] {
 	position: relative;
 	overflow: hidden;
-	background-color: #333;
-	padding: 15px;
+	// background-color: #333;
+	// padding: 15px;
 	&.tabs-details__btn{
 		  @include adaptiveValue("padding", 15, 5, 0, $containerWidth, 767);
 	}
@@ -12,7 +12,6 @@
 	border-radius: 50%;
 	background-color: rgba(255, 255, 255, 0.3);
 	border: 1px solid rgba(255, 255, 255, 0.5);
-
 	animation: button-circle 1.5s ease forwards;
 }
 @keyframes button-circle {

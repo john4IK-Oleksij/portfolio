@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version-js correct+final about-block"
+git commit -m "version-contact-form"
 git push
 ========================
 What matters to me?
@@ -121,3 +121,6 @@ Technologies
 HTML5 · CSS3 · SCSS · JavaScript · Git · GitHub · Vite · Swiper · LightGallery · Google Maps API · Figma
 Principles
 Semantic HTML · BEM · Responsive Design · CSS Grid · Flexbox · Cross-Browser Compatibility · Component-Based Architecture · Performance Awareness · Clean Code
+================== portfolio =========
+token: 8617451010:AAH7qn7tip3VjFz1R8L9QYj2Sf7-0d3Kr80
+"id":7470562345

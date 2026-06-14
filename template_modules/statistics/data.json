@@ -140,6 +140,17 @@
         "date": "14.06.2026",
         "start": 1781424161949,
         "end": 1781431794474
+      },
+      {
+        "date": "14.06.2026",
+        "start": 1781436908480,
+        "end": 1781448015202
+      },
+      {
+        "date": "14.06.2026",
+        "start": 1781451671895,
+        "end": 1781461219172,
+        "type": "build"
       }
     ],
     "files": [
@@ -239,7 +250,10 @@
       "savoure-02.jpg",
       "savoure-07.jpg",
       "savoure-06.jpg",
-      "menu.html"
+      "menu.html",
+      "popup.html",
+      "main.html",
+      "popup.scss"
     ]
   }
 }
