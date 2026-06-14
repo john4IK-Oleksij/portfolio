@@ -70,6 +70,7 @@ const searchWord = document.querySelector(".search-box__word");
 const searchMeasure = document.querySelector(".search-box__measure");
 const heroImage = document.querySelector(".hero__image");
 const answerText = document.querySelector(".hero__answer-text");
+const defaultAnswerText = answerText.innerHTML;
 const counter = document.querySelector(".hero__counter");
 const dots = document.querySelectorAll(".hero__dot");
 let currentSlide = 0;
@@ -102,7 +103,6 @@ function eraseText(element, speed = 60) {
     }, speed);
   });
 }
-// ?-------------------
 function renderSlide(index) {
   const slide = heroData[index];
   heroImage.src = slide.image;
@@ -110,6 +110,16 @@ function renderSlide(index) {
   counter.textContent = `${String(index + 1).padStart(2, "0")} / ${String(heroData.length).padStart(2, "0")}`;
   dots.forEach((dot, dotIndex) => {
     dot.classList.toggle("hero__dot--active", dotIndex === index);
+  });
+}
+function resetHero() {
+  currentSlide = 0;
+searchWord.textContent = "";
+  heroImage.src = heroData[0].image;
+answerText.innerHTML = defaultAnswerText;
+  counter.textContent = `01 / ${String(heroData.length).padStart(2, "0")}`;
+  dots.forEach((dot, index) => {
+    dot.classList.toggle("hero__dot--active", index === 0);
   });
 }
 async function runHero() {
@@ -138,6 +148,8 @@ if (window.scrollY > heroSection.offsetHeight) {
 const workSection = document.querySelector(".details");
 const header = document.querySelector(".header");
 smoothScrollTo(workSection.offsetTop - header.offsetHeight - 20, 3000);
+await wait(10000);
+resetHero();
 }
 async function changeSlide(index) {
   heroImage.classList.add("hero__image--hidden");

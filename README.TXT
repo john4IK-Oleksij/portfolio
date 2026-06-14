@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version-about-head"
+git commit -m "version-js correct+final about-block"
 git push
 ========================
 What matters to me?
