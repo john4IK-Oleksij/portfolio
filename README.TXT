@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version-contact-form"
+git commit -m "version-intent to index"
 git push
 ========================
 What matters to me?

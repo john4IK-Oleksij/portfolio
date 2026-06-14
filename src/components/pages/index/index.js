@@ -1,4 +1,4 @@
-import "./intent.scss";
+import "./index.scss";
 // >===================
 import vision from "@img/vision.jpg";
 import experience from "@img/experience.jpg";
@@ -114,9 +114,9 @@ function renderSlide(index) {
 }
 function resetHero() {
   currentSlide = 0;
-searchWord.textContent = "";
+  searchWord.textContent = "";
   heroImage.src = heroData[0].image;
-answerText.innerHTML = defaultAnswerText;
+  answerText.innerHTML = defaultAnswerText;
   counter.textContent = `01 / ${String(heroData.length).padStart(2, "0")}`;
   dots.forEach((dot, index) => {
     dot.classList.toggle("hero__dot--active", index === 0);
@@ -139,17 +139,17 @@ async function runHero() {
     await wait(1000);
     currentSlide++;
   }
-await typeText("Show me the details.", searchWord);
-await wait(1500);
-const heroSection = document.querySelector(".hero");
-if (window.scrollY > heroSection.offsetHeight) {
-  return;
-}
-const workSection = document.querySelector(".details");
-const header = document.querySelector(".header");
-smoothScrollTo(workSection.offsetTop - header.offsetHeight - 20, 3000);
-await wait(10000);
-resetHero();
+  await typeText("Show me the details.", searchWord);
+  await wait(1500);
+  const heroSection = document.querySelector(".hero");
+  if (window.scrollY > heroSection.offsetHeight) {
+    return;
+  }
+  const workSection = document.querySelector(".details");
+  const header = document.querySelector(".header");
+  smoothScrollTo(workSection.offsetTop - header.offsetHeight - 20, 3000);
+  await wait(10000);
+  resetHero();
 }
 async function changeSlide(index) {
   heroImage.classList.add("hero__image--hidden");
@@ -183,18 +183,12 @@ if (form) {
   form.addEventListener("submit", async function (e) {
     e.preventDefault();
     const submitButton = this.querySelector('[type="submit"]');
-    const name = this.querySelector('[name="name"]')
-      .value
-      .trim();
-    const messenger = this.querySelector('[name="messenger"]')
-      .value
-      .trim();
-    const contact = this.querySelector('[name="contact"]')
-      .value
-      .trim();
+    const name = this.querySelector('[name="name"]').value.trim();
+    const messenger = this.querySelector('[name="messenger"]').value.trim();
+    const contact = this.querySelector('[name="contact"]').value.trim();
     const website = this.querySelector('[name="website"]').value.trim();
     if (!name || !messenger || !contact) {
-   alert("Please fill in all fields");
+      alert("Please fill in all fields");
       return;
     }
     if (name.length < 2) {
@@ -223,11 +217,11 @@ if (form) {
       if (!response.ok || !result.ok) {
         throw new Error(result.message || "Server error");
       }
-     alert("Thank you! I'll get back to you soon.");
+      alert("Thank you! I'll get back to you soon.");
       this.reset();
     } catch (error) {
       console.error(error);
-     alert("Failed to send. Please try again later.");
+      alert("Failed to send. Please try again later.");
     } finally {
       submitButton.disabled = false;
     }

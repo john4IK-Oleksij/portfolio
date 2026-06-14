@@ -82,7 +82,7 @@ export default defineConfig(({ command, mode, ssrBuild }) => {
       logLevel: "silent",
       publicDir: false,
       server: {
-        open: isWp ? "http://localhost:8080" : "/intent.html",
+        open: isWp ? "http://localhost:8080" : "/index.html",
         host: templateConfig.server.hostname,
         port: templateConfig.server.port,
         proxy: {
@@ -154,7 +154,7 @@ export default defineConfig(({ command, mode, ssrBuild }) => {
                 //templateImports.addVersion((new Date()).getTime())
                 name: "add-version",
                 apply: "build",
-                transformintentHtml(html) {
+                transformindexHtml(html) {
                   const version = new Date().getTime();
                   const regex =
                     /<script[^>]*src\s*=\s*["']([^"']+\.js)["'][^>]*><\/script>|<link[^>]*href\s*=\s*["']([^"']+\.css)["'][^>]*>|<link[^>]*href\s*=\s*["']([^"']+\.js)["'][^>]*>/gi;
@@ -262,7 +262,7 @@ export default defineConfig(({ command, mode, ssrBuild }) => {
             silenceDeprecations: [],
             additionalData: `
 						@use "sass:math";
-						@use "@styles/includes/intent.scss" as *;
+						@use "@styles/includes/index.scss" as *;
 					`,
             sourceMap: true,
             quietDeps: true,
@@ -407,7 +407,7 @@ export default defineConfig(({ command, mode, ssrBuild }) => {
             silenceDeprecations: [],
             additionalData: `
 						@use "sass:math";
-						@use "@styles/includes/intent.scss" as *;
+						@use "@styles/includes/index.scss" as *;
 					`,
             sourceMap: true,
             quietDeps: true,

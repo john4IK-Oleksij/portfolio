@@ -410,7 +410,7 @@
       width: 32px;
       height: 14px;
       path {
-        transform-origin: left center; // точка масштабування зліва, щоб розтягувалось вправо
+        transform-origin: left center; 
         transition: transform 0.3s ease;
       }
       @media (max-width: 767.98px) {
@@ -419,10 +419,9 @@
     }
     @media (any-hover: hover) {
       &:hover {
-        // Зміна фону при наведенні
-        background-color: var(--hover-color);
+            background-color: #2269cc74;
         svg path {
-          transform: scaleX(1.5); // подовжити стрілку лише по горизонталі
+          transform: scaleX(1.5); 
         }
       }
     }
