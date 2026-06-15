@@ -5,6 +5,8 @@ import experience from "@img/experience.jpg";
 import precision from "@img/precision.jpg";
 import detaill from "@img/detaill.jpg";
 import comfort from "@img/comfort.jpg";
+console.log("vision =", vision);
+console.log("experience =", experience);
 const heroData = [
   {
     query: "Where does a project begin?",
