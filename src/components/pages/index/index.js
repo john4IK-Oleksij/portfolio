@@ -128,7 +128,7 @@ async function runHero() {
   answerText.classList.add("hero__answer-text--hidden");
   await wait(1000);
   while (currentSlide < heroData.length) {
-     console.log("slide:", currentSlide);
+    console.log("slide:", currentSlide);
     const slide = heroData[currentSlide];
     answerText.classList.add("hero__answer-text--hidden");
     await typeText(slide.query, searchWord);
