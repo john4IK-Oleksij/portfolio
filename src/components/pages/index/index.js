@@ -74,6 +74,7 @@ const answerText = document.querySelector(".hero__answer-text");
 const defaultAnswerText = answerText.innerHTML;
 const counter = document.querySelector(".hero__counter");
 const dots = document.querySelectorAll(".hero__dot");
+renderSlide(0);
 let currentSlide = 0;
 // >------------- druk --------------
 function typeText(text, element, speed = 180) {

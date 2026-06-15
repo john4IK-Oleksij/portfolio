@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "test2-hero +console.log"
+git commit -m "slide-hero corection"
 git push
 ========================
 What matters to me?
