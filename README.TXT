@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version-corect"
+git commit -m "final version"
 git push
 ========================
 What matters to me?

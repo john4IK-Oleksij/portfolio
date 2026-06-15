@@ -192,6 +192,11 @@
         "date": "15.06.2026",
         "start": 1781518681392,
         "end": 1781522954203
+      },
+      {
+        "date": "15.06.2026",
+        "start": 1781529566908,
+        "end": 1781535661000
       }
     ],
     "files": [
@@ -296,7 +301,14 @@
       "main.html",
       "popup.scss",
       "index.scss",
-      "index.js"
+      "index.js",
+      "privacy.html",
+      "policy.html",
+      "policy.js",
+      "policy.scss",
+      "terms.html",
+      "terms.js",
+      "terms.scss"
     ]
   }
 }
