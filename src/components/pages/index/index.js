@@ -3,7 +3,6 @@ import "./index.scss";
 import vision from "@img/vision.jpg";
 import experience from "@img/experience.jpg";
 import precision from "@img/precision.jpg";
-import detail from "@img/detail.jpg";
 import detaill from "@img/detaill.jpg";
 import comfort from "@img/comfort.jpg";
 const heroData = [
@@ -127,6 +126,7 @@ async function runHero() {
   answerText.classList.add("hero__answer-text--hidden");
   await wait(1000);
   while (currentSlide < heroData.length) {
+     console.log("slide:", currentSlide);
     const slide = heroData[currentSlide];
     answerText.classList.add("hero__answer-text--hidden");
     await typeText(slide.query, searchWord);
@@ -139,6 +139,7 @@ async function runHero() {
     await wait(1000);
     currentSlide++;
   }
+
   await typeText("Show me the details.", searchWord);
   await wait(1500);
   const heroSection = document.querySelector(".hero");

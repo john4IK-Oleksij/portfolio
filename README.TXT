@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "final version"
+git commit -m "test-hero"
 git push
 ========================
 What matters to me?
