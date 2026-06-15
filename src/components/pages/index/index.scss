@@ -410,7 +410,7 @@
       width: 32px;
       height: 14px;
       path {
-        transform-origin: left center; 
+        transform-origin: left center;
         transition: transform 0.3s ease;
       }
       @media (max-width: 767.98px) {
@@ -419,9 +419,9 @@
     }
     @media (any-hover: hover) {
       &:hover {
-            background-color: #2269cc74;
+        background-color: #2269cc74;
         svg path {
-          transform: scaleX(1.5); 
+          transform: scaleX(1.5);
         }
       }
     }
@@ -964,13 +964,24 @@
   display: grid;
   grid-template-columns: 1.2fr 0.95fr 1.2fr;
   @include adaptiveValue("padding-top", 60, 20);
+  @media (max-width: 767.98px) {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
   > * {
     &:not(:first-child) {
       padding-left: 20px;
+      
+      @media (max-width: 767.98px) {
+        padding-left: 0;
+      }
     }
     &:not(:last-child) {
       position: relative;
       padding-right: 20px;
+       @media (max-width: 767.98px) {
+    padding-right: 0;
+  }
       &::after {
         content: "";
         position: absolute;
@@ -1003,6 +1014,7 @@
   }
 }
 .skills {
+ 
   /* .skills__title */
   &__title {
     font-size: 28px;
@@ -1015,6 +1027,9 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
+    @media (max-width: 491px) {
+      grid-template-columns: 1fr;
+    }
   }
   /* .skills__item */
   &__item {
@@ -1067,6 +1082,7 @@
     padding: 10px;
     border-radius: 8px;
     background-color: var(--blue-color);
+      @include adaptiveValue("font-size", 22, 16);
   }
 }
 .principles {
@@ -1081,7 +1097,10 @@
   &__list {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+        @include adaptiveValue("gap", 20, 10);
+      @media (max-width: 767.98px) {
+       grid-template-columns: 1fr;
+      }
   }
   /* .principles__item */
   &__item {
@@ -1092,6 +1111,7 @@
     font-size: 20px;
     line-height: 1.2;
     color: var(--secondary-Text-color);
+          @include adaptiveValue("font-size", 20, 16);
     svg {
       width: 20px;
       height: 20px;
@@ -1102,23 +1122,30 @@
 .contact {
   /* .contact__container */
   &__container {
-    padding: 30px;
     position: relative;
     border: 1px solid #2269cc74;
+    @include adaptiveValue("padding", 30, 15, 0, $containerWidth, 767.98);
+    @media (max-width: 491px) {
+     padding:0;
+    }
   }
   /* .contact__body */
   &__body {
     background-color: #182233;
     display: grid;
     grid-template-columns: 1fr 1fr;
+    @media (max-width: 491px) {
+      grid-template-columns: 1fr;
+    }
   }
   /* .contact__descr */
   &__descr {
-    padding: 30px;
     display: flex;
     flex-direction: column;
     gap: 32px;
     position: relative;
+    @include adaptiveValue("gap", 32, 20, 0, $containerWidth, 767.98);
+    @include adaptiveValue("padding", 30, 15, 0, $containerWidth, 767.98);
     &::after {
       content: "";
       position: absolute;
@@ -1134,6 +1161,9 @@
         rgba(255, 255, 255, 0.3) 98%,
         rgb(255, 255, 255) 100%
       );
+      @media (max-width: 491px) {
+        display: none;
+      }
     }
     &::before {
       content: "";
@@ -1150,6 +1180,9 @@
         rgb(255, 255, 255, 0.2) 98%,
         rgb(255, 255, 255) 100%
       );
+      @media (max-width: 491px) {
+        display: none;
+      }
     }
   }
   /* .contact__label */
@@ -1183,7 +1216,12 @@
     font-weight: 300;
     line-height: 1.4;
     color: var(--main-color);
+    @include adaptiveValue("gap", 28, 10, 0, $containerWidth, 767.98);
     @include adaptiveValue("font-size", 24, 16, 0, 1220, 767);
+    @media (max-width: 991px) {
+      max-width: 100%;
+      width: 100%;
+    }
     &:not(:last-child) {
       @include adaptiveValue(
         "margin-bottom",
@@ -1210,6 +1248,9 @@
       rgba(255, 255, 255, 0.3) 98%,
       rgb(255, 255, 255) 100%
     );
+    @media (max-width: 491px) {
+      display: none;
+    }
   }
   &__border--right {
     right: 0;
@@ -1246,6 +1287,9 @@
         rgba(255, 255, 255, 0.3) 98%,
         rgb(255, 255, 255) 100%
       );
+      @media (max-width: 491px) {
+        display: none;
+      }
     }
     &::before {
       content: "";
@@ -1262,6 +1306,9 @@
         rgb(255, 255, 255, 0.2) 98%,
         rgb(255, 255, 255) 100%
       );
+      @media (max-width: 491px) {
+        display: none;
+      }
     }
   }
   /* .contact__list */
@@ -1293,12 +1340,14 @@
     font-weight: 300;
     letter-spacing: 1px;
     position: relative;
-    @include adaptiveValue("font-size", 20, 18, 0, 1220, 767);
     display: flex;
     align-items: center;
     gap: 30px;
-    padding: 20px;  
+    padding: 20px;
     transition: background-color 0.4s ease;
+    @include adaptiveValue("gap", 30, 15, 0, $containerWidth, 767.98);
+    @include adaptiveValue("padding", 20, 10, 0, $containerWidth, 767.98);
+    @include adaptiveValue("font-size", 20, 18, 0, 1220, 767);
     @media (any-hover: hover) {
       &:hover {
         background-color: #2269cc74;
@@ -1318,6 +1367,7 @@
       color: var(--secondary-Text-color);
       width: 30px;
       height: auto;
+      @include adaptiveValue("width", 40, 20, 0, $containerWidth, 767.98);
     }
   }
   /* .contact__link-way */
@@ -1340,7 +1390,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 40px;
+    @include adaptiveValue("padding", 40, 0, 0, $containerWidth, 767.98);
+    @include adaptiveValue("padding-top", 40, 20, 0, $containerWidth, 767.98);
   }
   /* .contact__btn */
   &__btn {
@@ -1350,11 +1401,26 @@
     text-transform: uppercase;
     line-height: 1.2;
     letter-spacing: 1px;
-    padding: 16px 40px;
     border: 1px solid var(--label-color);
     border-radius: 4px;
     transition: background-color 0.4s ease-in-out;
+    @include adaptiveValue("padding-top", 16, 10, 0, $containerWidth, 767.98);
+    @include adaptiveValue(
+      "padding-bottom",
+      16,
+      10,
+      0,
+      $containerWidth,
+      767.98
+    );
+    @include adaptiveValue("padding-left", 40, 10);
+    @include adaptiveValue("padding-right", 40, 10);
     @include adaptiveValue("font-size", 20, 18, 0, 1220, 767);
+    @media (max-width: 491px) {
+      text-transform: capitalize;
+      width: 100%;
+      justify-content: center;
+    }
     .contact__btn-icon {
       display: inline-flex;
       transform-origin: left center;
