@@ -219,6 +219,7 @@ if (form) {
       }
       alert("Thank you! I'll get back to you soon.");
       this.reset();
+      window.flsPopup?.close();
     } catch (error) {
       console.error(error);
       alert("Failed to send. Please try again later.");

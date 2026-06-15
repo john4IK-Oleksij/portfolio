@@ -172,6 +172,16 @@
         "start": 1781465406763,
         "end": 1781466099711,
         "type": "build"
+      },
+      {
+        "date": "15.06.2026",
+        "start": 1781512075517,
+        "end": 1781512113018
+      },
+      {
+        "date": "15.06.2026",
+        "start": 1781512123276,
+        "end": 1781513025721
       }
     ],
     "files": [
@@ -275,7 +285,8 @@
       "popup.html",
       "main.html",
       "popup.scss",
-      "index.scss"
+      "index.scss",
+      "index.js"
     ]
   }
 }

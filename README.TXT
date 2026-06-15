@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "version-intent to index"
+git commit -m "version-test popup"
 git push
 ========================
 What matters to me?
