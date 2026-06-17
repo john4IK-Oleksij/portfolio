@@ -9,7 +9,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap");
 
 // Стилі тега BODY
-// 
+//
 body {
   color: var(--main-color);
   font-family: var(--font-family);
@@ -26,6 +26,15 @@ body {
   // Сайт завантажений
   [data-fls-loaded] & {
   }
+}
+body > *:not(.preloader) {
+  opacity: 0;
+  visibility: hidden;
+}
+html.preloader-loaded body > *:not(.preloader) {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease;
 }
 // ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 // Оболонка WRAPPER

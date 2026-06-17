@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "preloader- process"
+git commit -m "preloader-FINAL"
 git push
 ========================
 What matters to me?

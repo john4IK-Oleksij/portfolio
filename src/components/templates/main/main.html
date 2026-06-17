@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="[[lang]]">
-	<include src="@components/layout/head/head.html" locals='{
+<include src="@components/layout/head/head.html" locals='{
 		"title":"[[title]]", 
 		"preloader": {
 			"enable":"[[preloader.enable]]",
@@ -9,21 +9,92 @@
 		"keywords":"[[keywords]]", 
 		"description":"[[description]]"
 	}'>
-	</include>
-	<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-	<script type="module" src="@components/templates/main/main.js"></script>
-	<link rel="stylesheet" href="@components/templates/main/main.scss">
-	<body>
-		<div class="wrapper">
-			<block name="header"></block>
-			<main class="page">
-				<block name="main"></block>
-			</main>
-			<block name="footer"></block>
+</include>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script type="module" src="@components/templates/main/main.js"></script>
+<link rel="stylesheet" href="@components/templates/main/main.scss">
+
+<body>
+	<div class="preloader">
+		<div class="animate">
+			<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+				<rect id="stand" x="149" y="472" width="169" height="16" rx="8" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-1" x="285" y="204" width="20" height="20" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-2" x="333" y="204" width="19" height="19" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-3" x="286" y="159" width="21" height="21" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-4" x="331" y="158" width="22" height="22" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-5" x="378" y="203" width="21" height="21" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-6" x="378" y="158" width="20" height="20" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-7" x="333" y="114" width="20" height="20" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-8" x="285" y="112" width="25" height="25" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-9" x="377" y="112" width="21" height="21" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-10" x="288" y="67" width="22" height="22" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-11" x="332" y="69" width="20" height="20" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-12" x="374" y="59" width="28" height="28" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-13" x="422" y="112" width="22" height="22" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-14" x="422" y="158" width="25" height="25" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-15" x="421" y="203" width="20" height="20" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-16" x="467" y="202" width="21" height="21" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-17" x="468" y="158" width="20" height="20" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-18" x="469" y="112" width="19" height="19" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-19" x="424" y="68" width="19" height="19" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<rect class="pixel pixel-20" x="460" y="55" width="36" height="36" fill="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;" />
+				<path id="arrow-head" d="M236.243 288.837L213.386 262.543L254.635 249.768L236.243 288.837Z" fill="#0053C7"
+					stroke="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;stroke:#0053C7;stroke:color(display-p3 0.0000 0.3258 0.7788);stroke-opacity:1;" />
+				<line id="arrow-shaft" x1="113.911" y1="372.576" x2="243.057" y2="260.311" stroke="#0053C7"
+					style="stroke:#0053C7;stroke:color(display-p3 0.0000 0.3258 0.7788);stroke-opacity:1;"
+					stroke-width="14" />
+				<circle id="arrow-dot" cx="126.672" cy="361.388" r="20.5" transform="rotate(4 126.672 361.388)"
+					fill="#0053C7" stroke="#0053C7"
+					style="fill:#0053C7;fill:color(display-p3 0.0000 0.3258 0.7788);fill-opacity:1;stroke:#0053C7;stroke:color(display-p3 0.0000 0.3258 0.7788);stroke-opacity:1;" />
+				<path id="monitor-right"
+					d="M34.5996 441.5C41.8613 448.028 51.4668 452 62 452H401C423.644 452 442 433.644 442 411V249H424V411C424 423.703 413.703 434 401 434H62C56.304 434 51.0917 431.929 47.0745 428.5L34.5996 441.5Z"
+					stroke="#0053C7" style="stroke:#0053C7;stroke:color(display-p3 0.0000 0.3258 0.7788);stroke-opacity:1;"
+					stroke-width="8" stroke-linejoin="round" />
+				<path id="monitor-left"
+					d="M39 411V153C39 140.297 49.2975 130 62 130H261V112H62C39.3563 112 21 130.356 21 153V411C21 423.54 26.6299 434.765 35.5 442.286L40.75 434.904L46 427.523C41.6833 423.342 39 417.484 39 411Z"
+					stroke="#0053C7" style="stroke:#0053C7;stroke:color(display-p3 0.0000 0.3258 0.7788);stroke-opacity:1;"
+					stroke-width="8" />
+			</svg>
+			<div class="animate__text">
+				<P>
+				</P>
+			</div>
 		</div>
-		<block name="popup">
-		
-		</block>
-		<script type="module" src="@js/app.js"></script>
-	</body>
+	</div>
+	<div class="wrapper">
+		<block name="header"></block>
+		<main class="page">
+			<block name="main"></block>
+		</main>
+		<block name="footer"></block>
+	</div>
+	<block name="popup">
+
+	</block>
+	<script type="module" src="@js/app.js"></script>
+</body>
+
 </html>

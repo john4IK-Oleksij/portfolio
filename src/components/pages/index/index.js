@@ -290,6 +290,7 @@ window.addEventListener("load", () => {
   }, 8000);
 
   setTimeout(() => {
+      document.documentElement.classList.add("preloader-loaded");
     preloader.remove();
     runHero();
   }, 8500);
