@@ -971,7 +971,7 @@
   > * {
     &:not(:first-child) {
       padding-left: 20px;
-      
+
       @media (max-width: 767.98px) {
         padding-left: 0;
       }
@@ -979,9 +979,9 @@
     &:not(:last-child) {
       position: relative;
       padding-right: 20px;
-       @media (max-width: 767.98px) {
-    padding-right: 0;
-  }
+      @media (max-width: 767.98px) {
+        padding-right: 0;
+      }
       &::after {
         content: "";
         position: absolute;
@@ -1014,7 +1014,6 @@
   }
 }
 .skills {
- 
   /* .skills__title */
   &__title {
     font-size: 28px;
@@ -1082,7 +1081,7 @@
     padding: 10px;
     border-radius: 8px;
     background-color: var(--blue-color);
-      @include adaptiveValue("font-size", 22, 16);
+    @include adaptiveValue("font-size", 22, 16);
   }
 }
 .principles {
@@ -1097,10 +1096,10 @@
   &__list {
     display: grid;
     grid-template-columns: 1fr 1fr;
-        @include adaptiveValue("gap", 20, 10);
-      @media (max-width: 767.98px) {
-       grid-template-columns: 1fr;
-      }
+    @include adaptiveValue("gap", 20, 10);
+    @media (max-width: 767.98px) {
+      grid-template-columns: 1fr;
+    }
   }
   /* .principles__item */
   &__item {
@@ -1111,7 +1110,7 @@
     font-size: 20px;
     line-height: 1.2;
     color: var(--secondary-Text-color);
-          @include adaptiveValue("font-size", 20, 16);
+    @include adaptiveValue("font-size", 20, 16);
     svg {
       width: 20px;
       height: 20px;
@@ -1126,7 +1125,7 @@
     border: 1px solid #2269cc74;
     @include adaptiveValue("padding", 30, 15, 0, $containerWidth, 767.98);
     @media (max-width: 491px) {
-     padding:0;
+      padding: 0;
     }
   }
   /* .contact__body */
@@ -1464,3 +1463,209 @@
     margin: 0;
   }
 }
+// >=========== Animate logo =======
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--blue-color);
+  overflow: hidden;
+   transition: opacity 0.6s ease;
+}
+.animate {
+  
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: auto 450px;
+  gap: 80px;
+  justify-content: center;
+  align-items: center;
+  transition:
+    left 1s ease,
+    top 1s ease,
+    transform 1s ease,
+    opacity 1s ease;
+  &__text {
+    min-width: 450px;
+    span: {
+      display: inline-block;
+    }
+    color: var(--hover-color);
+    font-size: 64px;
+    line-height: 1.5;
+  }
+  #monitor-left {
+    stroke-dasharray: 1105;
+    stroke-dashoffset: 1105;
+    animation: drawLeft 3s linear forwards;
+  }
+  #monitor-right {
+    stroke-dasharray: 1185;
+    stroke-dashoffset: 1185;
+    animation: drawRight 3s linear forwards;
+  }
+  #arrow-shaft {
+    stroke-dasharray: 171.12;
+    stroke-dashoffset: 171.12;
+    animation: drawShaft 1.5s linear forwards;
+    animation-delay: 2.5s;
+  }
+  #arrow-head {
+    stroke-dasharray: 121.2;
+    stroke-dashoffset: 121.2;
+    animation: drawHead 1.5s linear forwards;
+    animation-delay: 4s;
+  }
+  #arrow-head {
+    opacity: 0;
+    animation: showHead 0.01s linear forwards;
+    animation-delay: 4s;
+  }
+  #stand {
+    transform-box: fill-box;
+    transform-origin: left center;
+    transform: scaleX(0);
+    animation: drawStand 2s linear forwards;
+    animation-delay: 3s;
+  }
+  #arrow-dot {
+    transform-box: fill-box;
+    transform-origin: left center;
+    transform: scale(0);
+    animation: showDot 1s linear forwards;
+    animation-delay: 2s;
+  }
+}
+.pixel {
+  opacity: 0;
+}
+.pixel-1 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 2.2s;
+}
+.pixel-2 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 5.1s;
+}
+.pixel-3 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.8s;
+}
+.pixel-4 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 4.4s;
+}
+.pixel-5 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3s;
+}
+.pixel-6 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.5s;
+}
+.pixel-7 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 4s;
+}
+.pixel-8 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.5s;
+}
+.pixel-9 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.8s;
+}
+.pixel-10 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 2.7s;
+}
+.pixel-11 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.9s;
+}
+.pixel-12 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.3s;
+}
+.pixel-13 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.4s;
+}
+.pixel-14 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 4.9s;
+}
+.pixel-15 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.1s;
+}
+.pixel-16 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 4s;
+}
+.pixel-17 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 4.2s;
+}
+.pixel-18 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.7s;
+}
+.pixel-19 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 3.7s;
+}
+.pixel-20 {
+  animation: showPixel 0.3s forwards;
+  animation-delay: 4.5s;
+}
+
+@keyframes showPixel {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes drawShaft {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes drawLeft {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes drawRight {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes drawHead {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes showHead {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes drawStand {
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes showDot {
+  to {
+    transform: scale(1);
+  }
+}
+// >---------------
+

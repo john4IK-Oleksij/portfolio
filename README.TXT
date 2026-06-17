@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку каналу
 ===========================
 git add .
-git commit -m "fonts corection"
+git commit -m "preloader- process"
 git push
 ========================
 What matters to me?

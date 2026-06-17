@@ -221,6 +221,56 @@
         "start": 1781541692523,
         "end": 1781541735434,
         "type": "build"
+      },
+      {
+        "date": "16.06.2026",
+        "start": 1781597552982,
+        "end": 1781606579393
+      },
+      {
+        "date": "16.06.2026",
+        "start": 1781614719042,
+        "end": 1781624424099
+      },
+      {
+        "date": "16.06.2026",
+        "start": 1781624439915,
+        "end": 1781625972384
+      },
+      {
+        "date": "16.06.2026",
+        "start": 1781632965288,
+        "end": 1781640333092
+      },
+      {
+        "date": "16.06.2026",
+        "start": 1781640344569,
+        "end": 1781647507883
+      },
+      {
+        "date": "17.06.2026",
+        "start": 1781680970418,
+        "end": 1781682411222
+      },
+      {
+        "date": "17.06.2026",
+        "start": 1781682615544,
+        "end": 1781688522967
+      },
+      {
+        "date": "17.06.2026",
+        "start": 1781689542498,
+        "end": 1781716035825
+      },
+      {
+        "date": "17.06.2026",
+        "start": 1781716051234,
+        "end": 1781719188017
+      },
+      {
+        "date": "17.06.2026",
+        "start": 1781719203048,
+        "end": 1781719936576
       }
     ],
     "files": [
@@ -332,7 +382,19 @@
       "policy.scss",
       "terms.html",
       "terms.js",
-      "terms.scss"
+      "terms.scss",
+      "logo-icon(test).png",
+      "logo-icon_test_-removebg-preview.png",
+      "logo-icon_test_-removebg-preview (1).png",
+      "app.js",
+      "new-logo.svg",
+      "gsap.js",
+      "gsap.scss",
+      "monitor.svg",
+      "logo-icon-final.zip",
+      "favicon.ico",
+      "Logo.png",
+      "Logo.jpg"
     ]
   }
 }

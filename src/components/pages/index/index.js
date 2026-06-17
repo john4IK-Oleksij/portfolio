@@ -5,8 +5,13 @@ import experience from "@img/experience.jpg";
 import precision from "@img/precision.jpg";
 import detaill from "@img/detaill.jpg";
 import comfort from "@img/comfort.jpg";
-console.log("vision =", vision);
-console.log("experience =", experience);
+const defaultSlide = {
+  query: "",
+  image: vision,
+  answer: `
+    Custom websites, from concept to implementation.
+  `,
+};
 const heroData = [
   {
     query: "Where does a project begin?",
@@ -71,10 +76,10 @@ const searchWord = document.querySelector(".search-box__word");
 const searchMeasure = document.querySelector(".search-box__measure");
 const heroImage = document.querySelector(".hero__image");
 const answerText = document.querySelector(".hero__answer-text");
-const defaultAnswerText = answerText.innerHTML;
 const counter = document.querySelector(".hero__counter");
 const dots = document.querySelectorAll(".hero__dot");
-renderSlide(0);
+answerText.innerHTML = defaultSlide.answer;
+heroImage.src = defaultSlide.image;
 let currentSlide = 0;
 // >------------- druk --------------
 function typeText(text, element, speed = 180) {
@@ -117,15 +122,15 @@ function renderSlide(index) {
 function resetHero() {
   currentSlide = 0;
   searchWord.textContent = "";
-  heroImage.src = heroData[0].image;
-  answerText.innerHTML = defaultAnswerText;
+  answerText.innerHTML = defaultSlide.answer;
+  heroImage.src = defaultSlide.image;
   counter.textContent = `01 / ${String(heroData.length).padStart(2, "0")}`;
   dots.forEach((dot, index) => {
     dot.classList.toggle("hero__dot--active", index === 0);
   });
 }
 async function runHero() {
-  await wait(5000);
+  await wait(2000);
   answerText.classList.add("hero__answer-text--hidden");
   await wait(1000);
   while (currentSlide < heroData.length) {
@@ -177,7 +182,6 @@ function smoothScrollTo(targetY, duration = 2500) {
   }
   requestAnimationFrame(animate);
 }
-runHero();
 function wait(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -232,3 +236,61 @@ if (form) {
     }
   });
 }
+// >========= Animate/ text-druk ============
+window.addEventListener("load", () => {
+  const text = document.querySelector(".animate__text p");
+  if (!text) return;
+  const lines = ["From idea", "to interface"];
+  text.innerHTML = "";
+  async function typeText() {
+    for (let i = 0; i < lines.length; i++) {
+      const span = document.createElement("span");
+      text.appendChild(span);
+      for (const char of lines[i]) {
+        span.textContent += char;
+        await sleep(100);
+      }
+      if (i < lines.length - 1) {
+        text.appendChild(document.createElement("br"));
+        await sleep(300);
+      }
+    }
+  }
+  function sleep(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+  setTimeout(typeText, 4000);
+});
+// >----------- Preloader --------
+window.addEventListener("load", () => {
+  const preloader = document.querySelector(".preloader");
+  const animate = document.querySelector(".animate");
+
+  setTimeout(() => {
+    const rect = animate.getBoundingClientRect();
+
+    animate.style.position = "fixed";
+    animate.style.left = `${rect.left}px`;
+    animate.style.top = `${rect.top}px`;
+    animate.style.width = `${rect.width}px`;
+    animate.style.height = `${rect.height}px`;
+    animate.style.margin = "0";
+
+    requestAnimationFrame(() => {
+      animate.style.left = "0px";
+      animate.style.top = "0px";
+      animate.style.transformOrigin = "top left";
+      animate.style.transform = "scale(0.02)";
+      animate.style.opacity = "0";
+    });
+  }, 7500);
+
+  setTimeout(() => {
+    preloader.style.opacity = "0";
+  }, 8000);
+
+  setTimeout(() => {
+    preloader.remove();
+    runHero();
+  }, 8500);
+});

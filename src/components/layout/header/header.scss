@@ -1,19 +1,19 @@
 .header {
-	position: fixed;
-	top: 0;
-	left: 0;
-	width: 100%;
-	z-index: 100;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
   padding-block: 16px;
-background: linear-gradient(
-  135deg,
-  rgba(255, 255, 255, 0.12) 0%,
-  rgba(255, 255, 255, 0.04) 100%
-);
-backdrop-filter: blur(24px);
--webkit-backdrop-filter: blur(24px);
-border: 1px solid rgba(255, 255, 255, 0.1);
-  
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  @include adaptiveValue("padding-block", 16, 10, 0, 1220, 767);
   /* .heiner */
 
   &__container {
@@ -33,17 +33,16 @@ border: 1px solid rgba(255, 255, 255, 0.1);
     z-index: 5;
     display: flex;
     align-items: flex-end;
-  @include adaptiveValue("gap", 20, 12);
+    @include adaptiveValue("gap", 20, 12);
+    img {
+      width:54px;
+      height: 54px;
+      object-fit: cover;
+      @include adaptiveValue("width", 100, 60, 0, $containerWidth, 767);
+      @include adaptiveValue("height", 80, 50, 0, $containerWidth, 767);
+    }
   }
   /* .header__logo-image */
-
-  &__logo-image {
-    width: 64px;
-    height: 64px;
-    object-fit: cover;
-      @include adaptiveValue("width", 64, 40, 0, $containerWidth, 767);
-      @include adaptiveValue("height", 64, 40, 0, $containerWidth, 767);
-  }
 
   /* .header__logo-text */
 

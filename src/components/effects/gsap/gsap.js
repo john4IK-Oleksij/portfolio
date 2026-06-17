@@ -2,9 +2,11 @@
 import { FLS } from "@js/common/functions.js";
 // Docs: https://www.npmjs.com/package/gsap
 import { gsap, ScrollTrigger, Draggable, MotionPathPlugin } from "gsap/all";
-// Стилі модуля
-import './gsap.scss'
+import { MorphSVGPlugin } from "gsap/all";
 
+import "./gsap.scss";
+
+gsap.registerPlugin(MorphSVGPlugin);
 function gsapInit() {
 	// Example
 	const chars = document.querySelectorAll('[data-fls-splittype][data-fls-gsap] .char')
