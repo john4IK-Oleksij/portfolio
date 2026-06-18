@@ -1,23 +1,23 @@
 .page {
   /* .page__hero */
   &__hero {
-    @include adaptiveValue("margin-bottom", 100, 24);
+    @include adaptiveValue("margin-bottom", 120, 48);
   }
   /* .page__details */
   &__details {
-    @include adaptiveValue("margin-bottom", 100, 24);
+    @include adaptiveValue("margin-bottom", 120, 48);
   }
   /* .page__work */
   &__work {
-    @include adaptiveValue("margin-bottom", 100, 24);
+    @include adaptiveValue("margin-bottom", 120, 48);
   }
   /* .page__about */
   &__about {
-    @include adaptiveValue("margin-bottom", 100, 24);
+    @include adaptiveValue("margin-bottom", 120, 48);
   }
   /* .page__contact */
   &__contact {
-    @include adaptiveValue("margin-bottom", 100, 24);
+    @include adaptiveValue("margin-bottom", 120, 48);
   }
 }
 .hero {
@@ -309,10 +309,30 @@
 .details {
   position: relative;
   z-index: 1;
-  /* .details__container */
-
+   /* .details__container */
   &__container {
-    @include adaptiveValue("padding-top", 40, 15);
+    display: flex;
+    flex-direction: column;
+    @include adaptiveValue("padding-top", 40, 20);
+    @include adaptiveValue("gap", 40, 20);
+  }
+  /* .details__title */
+  &__title {
+    position: relative;
+    line-height: 1.05;
+    font-weight: 600;
+    padding-left: 40px;
+    @include adaptiveValue("font-size", 42, 32);
+    &:before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+      width: 15px;
+      height: 15px;
+      background-color: rgb(45, 132, 253);
+    }
   }
 
   /* .details__image */
@@ -776,17 +796,6 @@
   }
 }
 // >=========== about ============
-.about {
-  /* .about__container */
-  &__container {
-  }
-  /* .about__top */
-  &__top {
-  }
-  /* .about__bottom */
-  &__bottom {
-  }
-}
 .head-about {
   display: grid;
   grid-template-columns: 360px 1fr;
@@ -1185,12 +1194,13 @@
     }
   }
   /* .contact__label */
-  &__label {
-    text-transform: uppercase;
+  &__label { position: relative;
     line-height: 1.2;
     padding-left: 40px;
-    position: relative;
-    @include adaptiveValue("font-size", 32, 20, 0, 1220, 767);
+     line-height: 1.05;
+    font-weight: 600;
+    padding-left: 40px;
+    @include adaptiveValue("font-size", 42, 32);
     &:before {
       content: "";
       position: absolute;
@@ -1204,7 +1214,7 @@
   }
   /* .contact__title */
   &__title {
-    @include adaptiveValue("font-size", 64, 28, 0, 1220, 767);
+    @include adaptiveValue("font-size", 64, 36, 0, 1220, 767);
   }
   /* .contact__text */
   &__text {
@@ -1452,7 +1462,7 @@
     transition: color 0.3s ease;
     @media (any-hover: hover) {
       &:hover {
-        color: var(--label-color);
+        color: var(--accent-color);
       }
     }
   }
@@ -1473,18 +1483,12 @@
   align-items: center;
   background: var(--blue-color);
   overflow: hidden;
-   transition: opacity 0.6s ease;
+  transition: opacity 0.6s ease;
 }
 .animate {
-  
-  display: flex;
-  justify-content: center;
-  align-items: end;
-  gap: 50px;
   margin-bottom: 40px;
   display: grid;
   grid-template-columns: auto 450px;
-  gap: 80px;
   justify-content: center;
   align-items: center;
   transition:
@@ -1492,14 +1496,33 @@
     top 1s ease,
     transform 1s ease,
     opacity 1s ease;
+  @include adaptiveValue("gap", 80, 20);
+  @media (max-width: 767.98px) {
+    height: auto;
+    grid-template-columns: 1fr;
+  }
+  svg {
+    height: auto;
+    @include adaptiveValue("width", 512, 150, 0, $containerWidth, 767.98);
+    @media (max-width: 767.98px) {
+    width: 100%;
+      height: auto;
+    }
+  }
   &__text {
     min-width: 450px;
+    color: var(--hover-color);
+    line-height: 1.5;
+    @include adaptiveValue("font-size", 64, 28);
+    @include adaptiveValue("width", 450, 200, 0, $containerWidth, 767.98);
+    @media (max-width: 767.98px) {
+         min-width: 0;
+      width: 100%;
+      text-align: center;
+    }
     span: {
       display: inline-block;
     }
-    color: var(--hover-color);
-    font-size: 64px;
-    line-height: 1.5;
   }
   #monitor-left {
     stroke-dasharray: 1105;
@@ -1668,4 +1691,3 @@
   }
 }
 // >---------------
-
