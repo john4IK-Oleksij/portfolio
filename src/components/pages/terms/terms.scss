@@ -7,9 +7,26 @@
     margin-bottom: 20px;
   }
   & .header__logo-link {
+    position: relative;
+    z-index: 5;
     display: flex;
-    align-items: end;
-    gap: 20px;
+    align-items: flex-end;
+    @include adaptiveValue("gap", 20, 12);
+    img {
+      width: 54px;
+      height: 54px;
+      object-fit: cover;
+      @include adaptiveValue("width", 100, 60, 0, $containerWidth, 767);
+      @include adaptiveValue("height", 80, 50, 0, $containerWidth, 767);
+    }
+  }
+  /* .header__logo-text */
+  & .header__logo-text {
+    font-family: "GeneralSans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--secondary-Text-color);
   }
   &__container {
     max-width: 900px;
