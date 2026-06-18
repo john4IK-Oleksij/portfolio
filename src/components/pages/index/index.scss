@@ -309,7 +309,7 @@
 .details {
   position: relative;
   z-index: 1;
-   /* .details__container */
+  /* .details__container */
   &__container {
     display: flex;
     flex-direction: column;
@@ -382,8 +382,8 @@
     @include adaptiveValue("gap", 15, 10);
     @media (max-width: 767.98px) {
       flex-direction: row;
-      flex: 0 0 auto;
-      width: auto;
+      flex-wrap: wrap;
+      width: 100%;
     }
   }
   /* .tabs-details__subtitle */
@@ -1194,10 +1194,11 @@
     }
   }
   /* .contact__label */
-  &__label { position: relative;
+  &__label {
+    position: relative;
     line-height: 1.2;
     padding-left: 40px;
-     line-height: 1.05;
+    line-height: 1.05;
     font-weight: 600;
     padding-left: 40px;
     @include adaptiveValue("font-size", 42, 32);
@@ -1496,17 +1497,22 @@
     top 1s ease,
     transform 1s ease,
     opacity 1s ease;
+
   @include adaptiveValue("gap", 80, 20);
+
   @media (max-width: 767.98px) {
-    height: auto;
     grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    justify-items: center;
+    align-items: center;
+    row-gap: 20px;
   }
   svg {
     height: auto;
-    @include adaptiveValue("width", 512, 150, 0, $containerWidth, 767.98);
+    @include adaptiveValue("width", 512, 270);
     @media (max-width: 767.98px) {
-    width: 100%;
-      height: auto;
+      grid-row: 1;
+      justify-self: center;
     }
   }
   &__text {
@@ -1516,9 +1522,11 @@
     @include adaptiveValue("font-size", 64, 28);
     @include adaptiveValue("width", 450, 200, 0, $containerWidth, 767.98);
     @media (max-width: 767.98px) {
-         min-width: 0;
-      width: 100%;
+      grid-row: 2;
+      justify-self: center;
       text-align: center;
+      min-width: 0;
+      min-height: 3em;
     }
     span: {
       display: inline-block;

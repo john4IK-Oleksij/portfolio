@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку 
 ===========================
 git add .
-git commit -m "preloader-mobile-adaptive. +details-title"
+git commit -m "preloader&small-correction"
 git push
 ========================
 1. Технічне SEO (обов'язково)
