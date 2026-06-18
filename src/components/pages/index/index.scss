@@ -357,10 +357,6 @@
   &__head {
     @include adaptiveValue("margin-bottom", 40, 15);
   }
-  /* .details__tabs */
-
-  &__tabs {
-  }
 }
 .tabs-details {
   position: relative;
@@ -378,7 +374,9 @@
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
-    @include adaptiveValue("width", 300, 100);
+    // width: clamp(220px, 25vw, 300px);
+    width: 300px;
+    max-width: 100%;
     @include adaptiveValue("gap", 15, 10);
     @media (max-width: 767.98px) {
       flex-direction: row;

@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку 
 ===========================
 git add .
-git commit -m "preloader&small-correction"
+git commit -m "after-build-tabs-correction"
 git push
 ========================
 1. Технічне SEO (обов'язково)
