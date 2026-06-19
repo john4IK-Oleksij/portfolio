@@ -60,6 +60,7 @@ body::after {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  @include adaptiveValue("padding", 40, 10);
 }
 
 [data-fls-popup-youtube-place] iframe {
@@ -179,5 +180,5 @@ body::after {
   }
 }
 .contacts__honeypot {
-   display: none;
+  display: none;
 }

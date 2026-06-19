@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку 
 ===========================
 git add .
-git commit -m "correction-favicon"
+git commit -m "final(popup)"
 git push
 ========================
 1. Технічне SEO (обов'язково)
