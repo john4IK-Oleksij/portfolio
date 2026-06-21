@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку 
 ===========================
 git add .
-git commit -m "final(popup)"
+git commit -m " problem -> form"
 git push
 ========================
 1. Технічне SEO (обов'язково)
