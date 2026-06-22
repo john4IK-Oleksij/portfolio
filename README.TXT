@@ -22,7 +22,7 @@
 ❤️Дякую за підтримку 
 ===========================
 git add .
-git commit -m "robots&sitemap&preview"
+git commit -m "corection-work-furniture"
 git push
 ================= SEO =======
 1. Технічне SEO (обов'язково)
